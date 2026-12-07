@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Золотой дракон — китайский ресторан в Москве</title>
+<meta name="description" content="«Золотой дракон» — китайская кухня в центре Москвы: пекинская утка, димсамы ручной лепки, вок и лапша. Бронирование столов, доставка и заказ блюд онлайн.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0907'/%3E%3Crect x='3' y='3' width='58' height='58' rx='9' fill='none' stroke='%23c9a256' stroke-width='1.5'/%3E%3Ctext x='32' y='46' font-size='34' text-anchor='middle' fill='%23ecd5a1' font-family='serif'%3E龙%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0a0907">
+<link rel="stylesheet" href="css/fonts.css?v=20261130f">
+<link rel="stylesheet" href="css/styles.css?v=20261130i">
+<link rel="stylesheet" href="css/dark.css?v=20261207a">
+</head>
+<body data-view="home">
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<div class="backdrop" aria-hidden="true">
+  <div class="backdrop__lattice"></div>
+  <div class="backdrop__glow backdrop__glow--a"></div>
+  <div class="backdrop__glow backdrop__glow--b"></div>
+  <div class="backdrop__glyph">龍</div>
+  <div class="backdrop__vignette"></div>
+</div>
+
+<div class="topbar">
+  <div class="container topbar__inner">
+    <p class="topbar__item">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      Москва, Тверская, 12 · метро Пушкинская
+    </p>
+    <p class="topbar__item topbar__item--hide-sm">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.4l3.4 2"/></svg>
+      Ежедневно 12:00–23:30
+    </p>
+    <a class="topbar__phone" href="tel:+74951203688">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.2 3h3l1.4 3.6-2 1.4a12 12 0 0 0 5.4 5.4l1.4-2L19 12.8v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.2 5.2 2 2 0 0 1 6.2 3Z"/></svg>
+      +7 (495) 120-36-88
+    </a>
+  </div>
+</div>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="brand" href="#home" data-link="home" aria-label="Золотой дракон — на главную">
+      <span class="brand__seal" aria-hidden="true">龙</span>
+      <span class="brand__text">
+        <span class="brand__name">Золотой дракон</span>
+        <span class="brand__sub">金龙 · китайская кухня</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="mainNav" aria-label="Основная навигация">
+      <button class="nav__link" type="button" data-link="home">Главная</button>
+      <button class="nav__link" type="button" data-link="menu">Меню</button>
+      <button class="nav__link" type="button" data-link="about">О ресторане</button>
+      <button class="nav__link" type="button" data-link="delivery">Доставка</button>
+      <button class="nav__link" type="button" data-link="booking">Бронирование</button>
+      <button class="nav__link" type="button" data-link="contacts">Контакты</button>
+      <button class="nav__link nav__link--account" type="button" data-link="account">Личный кабинет</button>
+    </nav>
+
+    <div class="header__actions">
+      <button class="btn btn--ghost btn--account" type="button" id="accountBtn" aria-label="Личный кабинет">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.4" r="3.6"/><path d="M4.8 20c.7-3.6 3.6-5.6 7.2-5.6s6.5 2 7.2 5.6"/></svg>
+        <span id="accountLabel">Войти</span>
+      </button>
+      <button class="btn btn--cart" type="button" id="cartBtn" aria-label="Корзина">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2.2l2.2 10.2h9.3L20 8H7"/><circle cx="9.6" cy="19" r="1.5"/><circle cx="17.4" cy="19" r="1.5"/></svg>
+        <span class="btn--cart__text">Корзина</span>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+      <button class="burger" type="button" id="navToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= ГЛАВНАЯ ================= -->
+  <section class="view" id="view-home" data-view="home">
+    <div class="hero">
+      <div class="hero__media" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="eyebrow__line"></span> Москва · Тверская, 12 · с 2011 года</p>
+          <h1 class="hero__title">Настоящая китайская кухня <em>в центре Москвы</em></h1>
+          <p class="hero__lead">
+            Пекинская утка из собственной печи, димсамы ручной лепки и вок на живом огне.
+            Готовим из свежих продуктов каждый день — и привозим горячим к вашей двери.
+          </p>
+          <div class="hero__actions">
+            <button class="btn btn--primary btn--lg" type="button" data-link="menu">Смотреть меню</button>
+            <button class="btn btn--outline btn--lg" type="button" data-link="booking">Забронировать стол</button>
+          </div>
+          <dl class="hero__facts">
+            <div><dt id="heroRating">—</dt><dd>оценка гостей на сайте<br><span id="heroReviews">пока нет отзывов</span></dd></div>
+            <div><dt>18</dt><dd>блюд в сезонной карте<br><span>и 60+ в основном меню</span></dd></div>
+            <div><dt>60 мин</dt><dd>средняя доставка<br><span>в пределах ТТК</span></dd></div>
+          </dl>
+        </div>
+        <div class="hero__card">
+          <p class="hero__card-label">Шеф рекомендует</p>
+          <img src="assets/dish-pekingduck.jpg" alt="Утка по-пекински с блинами и соусом хойсин" width="1184" height="880" loading="lazy">
+          <div class="hero__card-body">
+            <div>
+              <h2>Утка по-пекински</h2>
+              <p>48 часов подготовки · печь на дровах</p>
+            </div>
+            <span class="price">2 890 ₽</span>
+          </div>
+          <button class="btn btn--light btn--block" type="button" data-add="pekingduck">Добавить в корзину</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-strip">
+      <div class="container feature-strip__inner">
+        <div class="feature"><span class="feature__num">01</span><p><strong>Своя печь для утки</strong>Дровяная печь и 48 часов подготовки</p></div>
+        <div class="feature"><span class="feature__num">02</span><p><strong>Димсамы вручную</strong>Лепим каждое утро, не замораживаем</p></div>
+        <div class="feature"><span class="feature__num">03</span><p><strong>Живой огонь</strong>Вок-станция на 220 °C прямо у зала</p></div>
+        <div class="feature"><span class="feature__num">04</span><p><strong>Честные продукты</strong>Без усилителей вкуса и красителей</p></div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> Выбор гостей</p>
+            <h2 class="section__title">Хиты меню</h2>
+          </div>
+          <button class="btn btn--text" type="button" data-link="menu">Всё меню <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="dish-grid" id="popularGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section--split section--paper">
+      <div class="container split">
+        <div class="split__media">
+          <img src="assets/interior-2.jpg" alt="Отдельный зал ресторана «Золотой дракон»" width="1392" height="752" loading="lazy">
+          <div class="split__note">
+            <span class="split__note-num">14</span>
+            <span>лет<br>на Тверской</span>
+          </div>
+        </div>
+        <div class="split__body">
+          <p class="eyebrow"><span class="eyebrow__line"></span> О ресторане</p>
+          <h2 class="section__title">Дом, где Китай<br>становится ближе</h2>
+          <p>
+            «Золотой дракон» открылся в 2011 году как маленькая чайная на двенадцать мест.
+            Сегодня это два зала, чайная комната и кухня, где работают повара из Гуанчжоу и Чэнду.
+          </p>
+          <p>
+            Мы не адаптируем рецепты под «европейский вкус»: вместо этого подбираем остроту под вас
+            и рассказываем, как есть сяо лун бао, чтобы не обжечься.
+          </p>
+          <ul class="tick-list">
+            <li>Сезонное меню каждые три месяца</li>
+            <li>Отдельный зал на 30 гостей для компаний</li>
+            <li>Детское меню и вегетарианские позиции</li>
+          </ul>
+          <button class="btn btn--primary" type="button" data-link="about">Наша история</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container quote">
+        <div class="quote__mark" aria-hidden="true">“</div>
+        <blockquote>
+          Китайская кухня — это не «остро» и не «соевый соус». Это баланс пяти вкусов:
+          кислого, горького, сладкого, солёного и умами. Наша задача — чтобы вы почувствовали все пять.
+        </blockquote>
+        <div class="quote__author">
+          <span class="quote__seal" aria-hidden="true">陈</span>
+          <p><strong>Чэнь Вэй</strong>бренд-шеф, стаж 22 года · Гуанчжоу</p>
+        </div>
+      </div>
+    </section>
+
+        <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> Отзывы</p>
+            <h2 class="section__title">Гости о нас</h2>
+          </div>
+          <div class="rating" id="reviewsSummary"><span>—</span> пока нет отзывов</div>
+        </div>
+
+        <div class="reviews" id="reviewsList"></div>
+
+        <div class="empty-state empty-state--sm reviews-empty" id="reviewsEmpty">
+          <p class="empty-state__icon" aria-hidden="true">龙</p>
+          <h3>Отзывов пока нет</h3>
+          <p>Расскажите, как прошёл вечер: отзыв появится здесь сразу после публикации.</p>
+        </div>
+
+        <form class="card-form review-form" id="reviewForm" novalidate>
+          <h2 class="card-form__title">Оставить отзыв</h2>
+          <div class="field-row">
+            <label class="field"><span>Ваше имя</span><input type="text" name="name" autocomplete="name" placeholder="Например, Анна К." required></label>
+            <div class="field">
+              <span>Оценка</span>
+              <div class="stars" role="radiogroup" aria-label="Оценка от 1 до 5">
+                <input type="radio" name="rating" id="star5" value="5" checked><label for="star5" aria-label="5 из 5">★</label>
+                <input type="radio" name="rating" id="star4" value="4"><label for="star4" aria-label="4 из 5">★</label>
+                <input type="radio" name="rating" id="star3" value="3"><label for="star3" aria-label="3 из 5">★</label>
+                <input type="radio" name="rating" id="star2" value="2"><label for="star2" aria-label="2 из 5">★</label>
+                <input type="radio" name="rating" id="star1" value="1"><label for="star1" aria-label="1 из 5">★</label>
+              </div>
+            </div>
+          </div>
+          <label class="field"><span>Отзыв</span><textarea name="text" rows="4" maxlength="500" required placeholder="Что заказывали, как обслужили, что запомнилось"></textarea></label>
+          <label class="check"><input type="checkbox" name="consent" required><span>Согласен на публикацию отзыва на сайте</span></label>
+          <button class="btn btn--primary" type="submit">Опубликовать отзыв</button>
+          <p class="form-hint">Отзыв сохраняется в этом браузере и сразу появляется в списке.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="promo-band">
+      <div class="container promo-band__inner">
+        <div>
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span> Первый заказ</p>
+          <h2>−10% по промокоду <span class="promo-code" id="promoCodeLabel">DRAGON10</span></h2>
+          <p>Скидка действует на заказ доставки и самовывоза. Скопируйте код и введите его в корзине.</p>
+        </div>
+        <div class="promo-band__actions">
+          <button class="btn btn--light" type="button" id="copyPromo">Скопировать промокод</button>
+          <button class="btn btn--outline-light" type="button" data-link="menu">Выбрать блюда</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-teaser">
+        <div class="contact-teaser__body">
+          <p class="eyebrow"><span class="eyebrow__line"></span> Как нас найти</p>
+          <h2 class="section__title">Тверская, 12</h2>
+          <p>Пять минут от метро «Пушкинская», вход со стороны двора — ищите красный фонарь у двери.</p>
+          <dl class="info-list">
+            <div><dt>Адрес</dt><dd>Москва, ул. Тверская, 12, стр. 1</dd></div>
+            <div><dt>Телефон</dt><dd><a href="tel:+74951203688">+7 (495) 120-36-88</a></dd></div>
+            <div><dt>Часы работы</dt><dd>Ежедневно 12:00–23:30, кухня до 23:00</dd></div>
+            <div><dt>Почта</dt><dd><a href="mailto:hello@golddragon.msk.ru">hello@golddragon.msk.ru</a></dd></div>
+          </dl>
+          <div class="contact-teaser__actions">
+            <button class="btn btn--primary" type="button" data-link="contacts">Контакты и схема</button>
+            <button class="btn btn--text" type="button" data-link="booking">Забронировать стол →</button>
+          </div>
+        </div>
+        <div class="map-card">
+          <div class="map-card__grid" aria-hidden="true"></div>
+          <div class="map-card__river" aria-hidden="true"></div>
+          <div class="map-card__pin"><span>龙</span></div>
+          <p class="map-card__label">Золотой дракон · Тверская, 12</p>
+          <a class="map-card__link" href="https://yandex.ru/maps/?text=Москва,%20Тверская%2012" target="_blank" rel="noopener">Открыть в Яндекс Картах ↗</a>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= МЕНЮ ================= -->
+  <section class="view" id="view-menu" data-view="menu" hidden>
+    <div class="page-head">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__line"></span> 18 позиций · сезон 2026</p>
+        <h1 class="page-head__title">Меню</h1>
+        <p class="page-head__lead">Выберите категорию, добавьте блюда в корзину — и мы приготовим их к вашему приходу или привезём домой.</p>
+      </div>
+    </div>
+
+    <div class="container menu-layout">
+      <div class="menu-toolbar">
+        <div class="menu-tabs" id="menuTabs" role="tablist" aria-label="Категории меню"></div>
+        <div class="menu-search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg>
+          <input type="search" id="menuSearch" placeholder="Найти блюдо: утка, лапша, чай…" aria-label="Поиск по меню">
+        </div>
+      </div>
+
+      <p class="menu-count" id="menuCount" aria-live="polite"></p>
+      <div class="dish-grid" id="menuGrid"></div>
+      <div class="empty-state" id="menuEmpty" hidden>
+        <p class="empty-state__icon" aria-hidden="true">龙</p>
+        <h3>Ничего не нашлось</h3>
+        <p>Попробуйте другой запрос или посмотрите всё меню.</p>
+        <button class="btn btn--outline" type="button" id="resetMenu">Сбросить фильтры</button>
+      </div>
+
+      <p class="menu-note">
+        <strong>Аллергии и острота.</strong> Все блюда готовим на заказ: попросите убрать чили, орехи или глютен.
+        Полный состав указан в карточке блюда. Цены указаны в рублях и включают НДС.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= О РЕСТОРАНЕ ================= -->
+  <section class="view" id="view-about" data-view="about" hidden>
+    <div class="page-head page-head--image page-head--about">
+      <div class="container">
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span> с 2011 года</p>
+        <h1 class="page-head__title">Ресторан,<br>в котором живёт Китай</h1>
+        <p class="page-head__lead">Два зала, чайная комната и кухня открытого огня на Тверской.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container split">
+        <div class="split__body">
+          <p class="eyebrow"><span class="eyebrow__line"></span> Наша история</p>
+          <h2 class="section__title">Началось с чайной<br>на двенадцать мест</h2>
+          <p>
+            В 2011 году Чэнь Вэй приехал в Москву из Гуанчжоу и открыл маленькую чайную:
+            шесть сортов чая, димсамы и два стола. Через два года гостей стало больше, чем мест,
+            и мы переехали в нынешний дом на Тверской.
+          </p>
+          <p>
+            Сегодня «Золотой дракон» — это команда из 34 человек, собственная печь для утки
+            и чайная комната, где проводят дегустации. Мы по-прежнему лепим димсамы руками
+            и варим бульоны по шесть часов.
+          </p>
+          <ul class="tick-list">
+            <li>Повара из Гуанчжоу, Чэнду и Харбина</li>
+            <li>Собственная печь для утки на дровах</li>
+            <li>Сезонное меню каждые три месяца</li>
+          </ul>
+        </div>
+        <div class="split__media">
+          <img src="assets/hero.jpg" alt="Зал ресторана с красными фонарями" width="1392" height="752" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> Хронология</p>
+            <h2 class="section__title">Пятнадцать лет</h2>
+          </div>
+        </div>
+        <ol class="timeline">
+          <li><span class="timeline__year">2011</span><div><h3>Чайная на Тверской</h3><p>Двенадцать мест, шесть сортов чая и первые димсамы.</p></div></li>
+          <li><span class="timeline__year">2014</span><div><h3>Переезд в нынешний дом</h3><p>Два зала, открытая вок-станция и печь для утки.</p></div></li>
+          <li><span class="timeline__year">2019</span><div><h3>Чайная комната</h3><p>Дегустации пуэра и улуна, мастер-классы по завариванию.</p></div></li>
+          <li><span class="timeline__year">2021</span><div><h3>Своя доставка</h3><p>Термобоксы, курьеры в штате и доставка за 60 минут.</p></div></li>
+          <li><span class="timeline__year">2026</span><div><h3>Новый сайт и онлайн-заказ</h3><p>Меню, бронирование и личный кабинет с историей заказов.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> Принципы</p>
+            <h2 class="section__title">Три вещи, которые мы не меняем</h2>
+          </div>
+        </div>
+        <div class="value-grid">
+          <article class="value">
+            <span class="value__num">01</span>
+            <h3>Продукт</h3>
+            <p>Свежая рыба, мясо без антибиотиков и овощи с рынка. Всё, что не продали за день, не подаём на следующий.</p>
+          </article>
+          <article class="value">
+            <span class="value__num">02</span>
+            <h3>Технология</h3>
+            <p>Бульоны варим шесть часов, утку готовим двое суток, тесто для димсамов замешиваем каждое утро.</p>
+          </article>
+          <article class="value">
+            <span class="value__num">03</span>
+            <h3>Гость</h3>
+            <p>Подстроим остроту, расскажем о блюде и запомним, что вы не едите. Без лишнего пафоса.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> Галерея</p>
+            <h2 class="section__title">Атмосфера</h2>
+          </div>
+        </div>
+        <div class="gallery">
+          <figure class="gallery__wide"><img src="assets/interior-2.jpg" alt="Отдельный зал с круглым столом" loading="lazy"><figcaption>Отдельный зал на 30 гостей</figcaption></figure>
+          <figure><img src="assets/dish-tea.jpg" alt="Жасминовый чай в чайнике" loading="lazy"><figcaption>Чайная церемония</figcaption></figure>
+          <figure><img src="assets/dish-xiaolong.jpg" alt="Сяо лун бао в бамбуковой пароварке" loading="lazy"><figcaption>Димсамы ручной лепки</figcaption></figure>
+        </div>
+        <div class="cta-row">
+          <p>Хотите посмотреть зал перед бронированием? Приезжайте днём — покажем всё без суеты.</p>
+          <button class="btn btn--primary" type="button" data-link="booking">Забронировать стол</button>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= ДОСТАВКА ================= -->
+  <section class="view" id="view-delivery" data-view="delivery" hidden>
+    <div class="page-head">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__line"></span> Доставка и оплата</p>
+        <h1 class="page-head__title">Горячее —<br>к вашей двери</h1>
+        <p class="page-head__lead">Собственная курьерская служба, термобоксы и среднее время 60 минут в пределах ТТК.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="value-grid value-grid--cards">
+          <article class="value">
+            <span class="value__num">01</span>
+            <h3>Доставка</h3>
+            <p>В пределах ТТК — 299 ₽, бесплатно от 2 500 ₽. За МКАД — от 590 ₽ по согласованию.</p>
+            <p class="value__meta">12:00–23:00 · 45–75 минут</p>
+          </article>
+          <article class="value">
+            <span class="value__num">02</span>
+            <h3>Самовывоз</h3>
+            <p>Забирайте на Тверской, 12 — минус 10% от суммы заказа и готово уже через 20 минут.</p>
+            <p class="value__meta">12:00–23:30 · без минимальной суммы</p>
+          </article>
+          <article class="value">
+            <span class="value__num">03</span>
+            <h3>Кейтеринг</h3>
+            <p>Утку целиком, димсамы и чай привезём на праздник или в офис от 10 гостей.</p>
+            <p class="value__meta">Заказ за 24 часа · от 15 000 ₽</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="container split">
+        <div class="split__body">
+          <p class="eyebrow"><span class="eyebrow__line"></span> Оплата</p>
+          <h2 class="section__title">Как удобно</h2>
+          <p>Оплачивайте онлайн или при получении — без скрытых сборов и сервисных наценок.</p>
+          <ul class="pay-list">
+            <li><span>Банковская карта</span><small>Visa, Mastercard, МИР</small></li>
+            <li><span>СБП</span><small>По QR-коду, без комиссии</small></li>
+            <li><span>Наличные</span><small>Курьеру или на кассе</small></li>
+            <li><span>Счёт для юрлиц</span><small>Закрывающие документы в течение дня</small></li>
+          </ul>
+        </div>
+        <div class="split__media split__media--stack">
+          <img src="assets/dish-beefnoodle.jpg" alt="Суп с острой лапшой и говядиной" loading="lazy">
+          <div class="note-card">
+            <p class="note-card__title">Обед в офис</p>
+            <p>Соберём комбо на 4, 6 или 10 человек и привезём к 13:00. Напишите нам — подберём меню.</p>
+            <a class="btn btn--text" href="mailto:hello@golddragon.msk.ru">Оставить заявку →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container faq">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span> Вопросы</p>
+          <h2 class="section__title">Коротко о важном</h2>
+        </div>
+        <div class="faq__list">
+          <details open>
+            <summary>Через сколько привезут заказ?</summary>
+            <p>В среднем 45–75 минут в пределах ТТК. Время подтверждает оператор звонком в течение 5 минут после оформления.</p>
+          </details>
+          <details>
+            <summary>Можно ли заказать утку по-пекински на определённое время?</summary>
+            <p>Да, утка готовится 48 часов, поэтому заказывайте минимум за сутки. В корзине укажите желаемое время доставки.</p>
+          </details>
+          <details>
+            <summary>Что если блюдо приехало холодным?</summary>
+            <p>Позвоните нам в течение часа — переделаем блюдо и привезём заново бесплатно. Термобоксы держат температуру 60 °C, но бывают пробки.</p>
+          </details>
+          <details>
+            <summary>Есть ли блюда без глютена и орехов?</summary>
+            <p>Да. В карточке блюда указаны аллергены, а в комментарии к заказу можно попросить убрать соевый соус или арахис.</p>
+          </details>
+          <details>
+            <summary>Как оплатить заказ юридическому лицу?</summary>
+            <p>Напишите на hello@golddragon.msk.ru с реквизитами — выставим счёт и передадим закрывающие документы вместе с заказом.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= БРОНИРОВАНИЕ ================= -->
+  <section class="view" id="view-booking" data-view="booking" hidden>
+    <div class="page-head page-head--image page-head--booking">
+      <div class="container">
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span> Стол на вашу дату</p>
+        <h1 class="page-head__title">Бронирование</h1>
+        <p class="page-head__lead">Подтвердим бронь звонком в течение 15 минут. Для компаний от 8 человек — отдельный зал.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container booking">
+        <form class="card-form" id="bookingForm" novalidate>
+          <h2 class="card-form__title">Забронировать стол</h2>
+          <div class="field-row">
+            <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required></label>
+            <label class="field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>Дата</span><input type="date" name="date" required></label>
+            <label class="field"><span>Время</span>
+              <select name="time" required>
+                <option value="">Выберите время</option>
+                <option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option>
+                <option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option>
+                <option>20:00</option><option>21:00</option><option>22:00</option>
+              </select>
+            </label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>Гостей</span>
+              <select name="guests" required>
+                <option value="">Сколько вас</option>
+                <option>1–2</option><option>3–4</option><option>5–7</option><option>8–12</option><option>13 и больше</option>
+              </select>
+            </label>
+            <label class="field"><span>Повод</span>
+              <select name="occasion">
+                <option>Просто ужин</option><option>День рождения</option><option>Деловая встреча</option><option>Годовщина</option><option>Чайная дегустация</option>
+              </select>
+            </label>
+          </div>
+          <label class="field"><span>Пожелания</span><textarea name="comment" rows="3" placeholder="Детское кресло, тихий стол, аллергии…"></textarea></label>
+          <label class="check"><input type="checkbox" name="consent" required><span>Согласен на обработку персональных данных для подтверждения брони</span></label>
+          <button class="btn btn--primary btn--block btn--lg" type="submit">Забронировать</button>
+          <p class="form-hint">Бронь держим 20 минут. Отменить можно по телефону +7 (495) 120-36-88.</p>
+        </form>
+
+        <aside class="booking__aside">
+          <div class="booking__photo">
+            <img src="assets/interior-2.jpg" alt="Отдельный зал ресторана" loading="lazy">
+          </div>
+          <div class="booking__info">
+            <h3>Два зала и чайная комната</h3>
+            <ul class="info-list info-list--tight">
+              <li><dt>Основной зал</dt><dd>60 мест, живая вок-станция</dd></li>
+              <li><dt>Отдельный зал</dt><dd>до 30 гостей, свой звук и экран</dd></li>
+              <li><dt>Чайная комната</dt><dd>до 8 гостей, дегустации по записи</dd></li>
+            </ul>
+            <p class="booking__note">Компаниям от 8 человек — депозит 1 000 ₽ с гостя, он вычитается из счёта.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container">
+        <div class="success-card" id="bookingSuccess" hidden>
+          <p class="success-card__icon" aria-hidden="true">✓</p>
+          <h2>Стол забронирован</h2>
+          <p id="bookingSuccessText"></p>
+          <p class="success-card__code">Номер брони: <strong id="bookingSuccessCode"></strong></p>
+          <button class="btn btn--outline" type="button" id="bookingAgain">Забронировать ещё</button>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= КОНТАКТЫ ================= -->
+  <section class="view" id="view-contacts" data-view="contacts" hidden>
+    <div class="page-head">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__line"></span> Москва, Тверская, 12</p>
+        <h1 class="page-head__title">Контакты</h1>
+        <p class="page-head__lead">Позвоните, напишите или зайдите — мы на связи ежедневно с 12:00 до 23:30.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container contacts">
+        <div class="contacts__cards">
+          <article class="contact-card">
+            <p class="contact-card__label">Адрес</p>
+            <p class="contact-card__value">Москва, ул. Тверская, 12, стр. 1</p>
+            <p class="contact-card__meta">5 минут от метро «Пушкинская», вход со двора</p>
+          </article>
+          <article class="contact-card">
+            <p class="contact-card__label">Телефоны</p>
+            <p class="contact-card__value"><a href="tel:+74951203688">+7 (495) 120-36-88</a></p>
+            <p class="contact-card__meta">Бронь · <a href="tel:+79251203688">+7 (925) 120-36-88</a> доставка</p>
+          </article>
+          <article class="contact-card">
+            <p class="contact-card__label">Часы работы</p>
+            <p class="contact-card__value">12:00–23:30</p>
+            <p class="contact-card__meta">Кухня до 23:00, доставка до 23:00</p>
+          </article>
+          <article class="contact-card">
+            <p class="contact-card__label">Почта и мессенджеры</p>
+            <p class="contact-card__value"><a href="mailto:hello@golddragon.msk.ru">hello@golddragon.msk.ru</a></p>
+            <p class="contact-card__meta">Telegram: @golddragon_msk · WeChat: golddragon</p>
+          </article>
+        </div>
+
+        <div class="contacts__map">
+          <div class="map-card map-card--wide">
+            <div class="map-card__grid" aria-hidden="true"></div>
+            <div class="map-card__river" aria-hidden="true"></div>
+            <div class="map-card__pin"><span>龙</span></div>
+            <p class="map-card__label">Золотой дракон · Тверская, 12</p>
+            <a class="map-card__link" href="https://yandex.ru/maps/?text=Москва,%20Тверская%2012" target="_blank" rel="noopener">Открыть в Яндекс Картах ↗</a>
+          </div>
+        </div>
+
+        <form class="card-form contacts__form" id="contactForm" novalidate>
+          <h2 class="card-form__title">Написать нам</h2>
+          <div class="field-row">
+            <label class="field"><span>Имя</span><input type="text" name="name" required placeholder="Ваше имя"></label>
+            <label class="field"><span>Телефон или почта</span><input type="text" name="contact" required placeholder="+7 или email"></label>
+          </div>
+          <label class="field"><span>Сообщение</span><textarea name="message" rows="4" required placeholder="Банкет, кейтеринг, отзыв или вопрос"></textarea></label>
+          <label class="check"><input type="checkbox" name="consent" required><span>Согласен на обработку персональных данных</span></label>
+          <button class="btn btn--primary" type="submit">Отправить сообщение</button>
+        </form>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= ЛИЧНЫЙ КАБИНЕТ ================= -->
+  <section class="view" id="view-account" data-view="account" hidden>
+    <div class="page-head">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__line"></span> Личный кабинет</p>
+        <h1 class="page-head__title">Мой дракон</h1>
+        <p class="page-head__lead">История заказов, бонусы и сохранённый адрес доставки.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="account-guest" id="accountGuest">
+          <p class="account-guest__icon" aria-hidden="true">龙</p>
+          <h2>Войдите, чтобы видеть заказы</h2>
+          <p>Личный кабинет хранит историю заказов и начисляет 5% бонусами с каждой покупки.</p>
+          <div class="account-guest__actions">
+            <button class="btn btn--primary btn--lg" type="button" data-auth="login">Войти</button>
+            <button class="btn btn--outline btn--lg" type="button" data-auth="register">Зарегистрироваться</button>
+          </div>
+        </div>
+
+        <div class="account" id="accountUser" hidden>
+          <div class="account__grid">
+            <aside class="account__profile">
+              <div class="account__avatar" id="accountAvatar">Д</div>
+              <h2 id="accountName">Гость</h2>
+              <p class="account__since" id="accountSince"></p>
+              <dl class="info-list info-list--tight">
+                <div><dt>Телефон</dt><dd id="accountPhone">—</dd></div>
+                <div><dt>Почта</dt><dd id="accountEmail">—</dd></div>
+                <div><dt>Адрес доставки</dt><dd id="accountAddress">не указан</dd></div>
+              </dl>
+              <div class="account__bonus">
+                <span id="accountBonus">0</span>
+                <p>бонусных рублей<br><small>1 бонус = 1 ₽ при следующем заказе</small></p>
+              </div>
+              <button class="btn btn--outline btn--block" type="button" data-logout>Выйти из аккаунта</button>
+            </aside>
+
+            <div class="account__orders">
+              <div class="section__head">
+                <div>
+                  <p class="eyebrow"><span class="eyebrow__line"></span> История</p>
+                  <h2 class="section__title section__title--sm">Мои заказы</h2>
+                </div>
+                <button class="btn btn--text" type="button" data-link="menu">Собрать новый заказ →</button>
+              </div>
+              <div id="ordersList"></div>
+              <div class="empty-state empty-state--sm" id="ordersEmpty" hidden>
+                <p class="empty-state__icon" aria-hidden="true">筷</p>
+                <h3>Пока нет заказов</h3>
+                <p>Скидка 10% по промокоду DRAGON10 — на доставку и самовывоз.</p>
+                <button class="btn btn--primary" type="button" data-link="menu">Открыть меню</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+</main>
+
+<!-- ================= ПОДВАЛ ================= -->
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <a class="brand brand--light" href="#home" data-link="home">
+        <span class="brand__seal" aria-hidden="true">龙</span>
+        <span class="brand__text"><span class="brand__name">Золотой дракон</span><span class="brand__sub">金龙 · китайская кухня</span></span>
+      </a>
+      <p>Китайская кухня в центре Москвы с 2011 года. Пекинская утка, димсамы, вок и чай.</p>
+      <div class="socials">
+        <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+        <a href="https://vk.com/" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+        <a href="https://yandex.ru/maps/?text=Москва,%20Тверская%2012" target="_blank" rel="noopener" aria-label="Яндекс Карты">Я</a>
+      </div>
+    </div>
+    <nav class="footer__col" aria-label="Разделы сайта">
+      <h3>Ресторан</h3>
+      <button type="button" data-link="menu">Меню</button>
+      <button type="button" data-link="about">О нас</button>
+      <button type="button" data-link="booking">Бронирование</button>
+      <button type="button" data-link="delivery">Доставка</button>
+    </nav>
+    <div class="footer__col">
+      <h3>Контакты</h3>
+      <p>Москва, ул. Тверская, 12, стр. 1</p>
+      <p><a href="tel:+74951203688">+7 (495) 120-36-88</a></p>
+      <p><a href="mailto:hello@golddragon.msk.ru">hello@golddragon.msk.ru</a></p>
+      <p>Ежедневно 12:00–23:30</p>
+    </div>
+    <div class="footer__col footer__col--pay">
+      <h3>Оплата и доставка</h3>
+      <p>Карта, СБП, наличные, счёт для юрлиц.</p>
+      <p>Доставка в пределах ТТК — 299 ₽, бесплатно от 2 500 ₽.</p>
+      <button class="btn btn--outline-light btn--sm" type="button" data-link="delivery">Условия доставки</button>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© 2026 Ресторан «Золотой дракон». Все права защищены.</p>
+    <p>Автор проекта — Тарасов Д. А.</p>
+    <p><a href="#privacy">Политика конфиденциальности</a></p>
+  </div>
+</footer>
+
+<!-- ================= КОРЗИНА ================= -->
+<div class="drawer" id="cartDrawer" aria-hidden="true">
+  <div class="drawer__scrim" data-close-cart></div>
+  <aside class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <header class="drawer__head">
+      <h2 id="cartTitle">Корзина</h2>
+      <button class="icon-btn" type="button" data-close-cart aria-label="Закрыть корзину">✕</button>
+    </header>
+
+    <div class="drawer__empty" id="cartEmpty">
+      <p class="empty-state__icon" aria-hidden="true">篮</p>
+      <h3>Пока пусто</h3>
+      <p>Добавьте блюда из меню — утку советуем заказывать заранее.</p>
+      <button class="btn btn--primary" type="button" data-link="menu" data-close-cart>Открыть меню</button>
+    </div>
+
+    <div class="drawer__body" id="cartBody" hidden>
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Промокод" aria-label="Промокод">
+        <button class="btn btn--outline" type="button" id="promoApply">Применить</button>
+      </div>
+      <p class="promo-hint" id="promoHint">Скидка 10% по промокоду DRAGON10</p>
+
+      <div class="segmented" role="radiogroup" aria-label="Способ получения">
+        <button class="segmented__btn is-active" type="button" data-fulfil="delivery" role="radio" aria-checked="true">Доставка</button>
+        <button class="segmented__btn" type="button" data-fulfil="pickup" role="radio" aria-checked="false">Самовывоз −10%</button>
+      </div>
+
+      <form class="checkout" id="checkoutForm" novalidate>
+        <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="name" required placeholder="Иван"></label>
+        <label class="field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" required placeholder="+7 (999) 123-45-67"></label>
+        <label class="field" id="addressField"><span>Адрес доставки</span><input type="text" name="address" autocomplete="street-address" placeholder="Улица, дом, квартира"></label>
+        <div class="field-row">
+          <label class="field"><span>Время</span>
+            <select name="time">
+              <option>Ближайшее</option><option>К 13:00</option><option>К 18:00</option><option>К 20:00</option><option>К 22:00</option>
+            </select>
+          </label>
+          <label class="field"><span>Оплата</span>
+            <select name="payment">
+              <option>Картой онлайн</option><option>СБП</option><option>Картой курьеру</option><option>Наличными</option>
+            </select>
+          </label>
+        </div>
+        <label class="field"><span>Комментарий</span><input type="text" name="comment" placeholder="Домофон, без острого, приборы…"></label>
+
+        <dl class="totals">
+          <div><dt>Блюда</dt><dd id="sumSubtotal">0 ₽</dd></div>
+          <div id="sumDiscountRow" hidden><dt>Скидка</dt><dd id="sumDiscount">0 ₽</dd></div>
+          <div><dt id="sumDeliveryLabel">Доставка</dt><dd id="sumDelivery">0 ₽</dd></div>
+          <div class="totals__total"><dt>Итого</dt><dd id="sumTotal">0 ₽</dd></div>
+          <div class="totals__bonus"><dt>Бонусы</dt><dd id="sumBonus">0</dd></div>
+        </dl>
+
+        <p class="promo-hint" id="minOrderHint" hidden>Минимальная сумма доставки — 1 000 ₽.</p>
+        <button class="btn btn--primary btn--block btn--lg" type="submit" id="checkoutSubmit">Оформить заказ</button>
+        <p class="form-hint">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
+      </form>
+    </div>
+
+    <div class="drawer__success" id="cartSuccess" hidden>
+      <p class="success-card__icon" aria-hidden="true">✓</p>
+      <h2>Заказ принят</h2>
+      <p id="orderSuccessText"></p>
+      <p class="success-card__code">Номер заказа: <strong id="orderSuccessCode"></strong></p>
+      <button class="btn btn--primary btn--block" type="button" id="goToOrders">Мои заказы</button>
+      <button class="btn btn--text" type="button" data-close-cart>Продолжить смотреть меню</button>
+    </div>
+  </aside>
+</div>
+
+<!-- ================= АВТОРИЗАЦИЯ ================= -->
+<div class="modal" id="authModal" aria-hidden="true">
+  <div class="modal__scrim" data-close-auth></div>
+  <div class="modal__dialog modal__dialog--sm" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="icon-btn modal__close" type="button" data-close-auth aria-label="Закрыть">✕</button>
+    <h2 class="modal__title" id="authTitle">Вход в личный кабинет</h2>
+    <div class="auth-tabs" role="tablist">
+      <button class="auth-tabs__btn is-active" type="button" data-auth-tab="login" role="tab" aria-selected="true">Вход</button>
+      <button class="auth-tabs__btn" type="button" data-auth-tab="register" role="tab" aria-selected="false">Регистрация</button>
+    </div>
+
+    <form class="auth-form" id="loginForm" novalidate>
+      <label class="field"><span>Почта</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+      <label class="field"><span>Пароль</span><input type="password" name="password" autocomplete="current-password" required placeholder="Не менее 6 символов"></label>
+      <p class="form-error" id="loginError" role="alert" hidden></p>
+      <button class="btn btn--primary btn--block" type="submit">Войти</button>
+      <p class="form-hint">Нет аккаунта? <button class="link-btn" type="button" data-auth-tab="register">Зарегистрируйтесь за минуту</button></p>
+    </form>
+
+    <form class="auth-form" id="registerForm" novalidate hidden>
+      <label class="field"><span>Имя</span><input type="text" name="name" autocomplete="name" required placeholder="Иван Петров"></label>
+      <label class="field"><span>Почта</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label>
+      <label class="field"><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" required placeholder="+7 (999) 123-45-67"></label>
+      <label class="field"><span>Пароль</span><input type="password" name="password" autocomplete="new-password" required placeholder="Не менее 6 символов"></label>
+      <label class="check"><input type="checkbox" name="consent" required><span>Согласен с обработкой персональных данных</span></label>
+      <p class="form-error" id="registerError" role="alert" hidden></p>
+      <button class="btn btn--primary btn--block" type="submit">Создать аккаунт</button>
+      <p class="form-hint">Уже с нами? <button class="link-btn" type="button" data-auth-tab="login">Войти</button></p>
+    </form>
+  </div>
+</div>
+
+<!-- ================= КАРТОЧКА БЛЮДА ================= -->
+<div class="modal" id="dishModal" aria-hidden="true">
+  <div class="modal__scrim" data-close-dish></div>
+  <div class="modal__dialog modal__dialog--dish" role="dialog" aria-modal="true" aria-labelledby="dishTitle">
+    <button class="icon-btn modal__close" type="button" data-close-dish aria-label="Закрыть">✕</button>
+    <div id="dishModalContent"></div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+<script src="js/data.js?v=20261207a"></script>
+<script src="js/app.js?v=20261207a"></script>
+<script>
+  /* Если index.html открыт в обход папки js (или файлы js удалил антивирус),
+     показываем понятное сообщение вместо неработающих вкладок. */
+  window.addEventListener('load', function () {
+    if (window.__ZD_BOOTED) return;
+    var box = document.createElement('div');
+    box.setAttribute('style', 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;' +
+      'background:#2b1a12;color:#fff;padding:14px 18px;border-radius:10px;' +
+      'font:15px/1.5 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3)');
+    box.textContent = 'Скрипты сайта не загрузились, поэтому разделы не переключаются. ' +
+      'Распакуйте архив целиком (папки js, css и assets должны лежать рядом с index.html) ' +
+      'и откройте index.html заново.';
+    document.body.appendChild(box);
+  });
+</script>
+</body>
+</html>

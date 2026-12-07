@@ -1,0 +1,6 @@
+zolotoy-drakon-site-v*.zip
+.server.log
+.freebuff/
+.cloud-attachments/
+tools/patch_reviews.py
+_sheet.*

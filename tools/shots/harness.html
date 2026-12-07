@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Снимок сайта</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d0b09; overflow: hidden; }
+  iframe { border: 0; display: block; background: #f8f3e9; }
+</style>
+</head>
+<body>
+<iframe id="frame"></iframe>
+<script>
+  // Служебная страница: открывает сайт в окне нужного размера и выполняет
+  // сценарий, чтобы снять состояния интерфейса (корзина, карточка блюда, вход).
+  const params = new URLSearchParams(location.search);
+  const width = Number(params.get('w') || 1440);
+  const height = Number(params.get('h') || 900);
+  const frame = document.getElementById('frame');
+
+  frame.width = width;
+  frame.height = height;
+  frame.style.width = width + 'px';
+  frame.style.height = height + 'px';
+  frame.src = params.get('u') || '/index.html#home';
+
+  frame.addEventListener('load', () => {
+    setTimeout(() => {
+      const doc = frame.contentDocument;
+      const win = frame.contentWindow;
+      const action = params.get('a') || '';
+      const click = (selector) => doc.querySelector(selector)?.click();
+
+      // Отключаем анимации, чтобы снимок фиксировал конечное состояние окна
+      const style = doc.createElement('style');
+      style.textContent = '*,*::before,*::after{animation-duration:0s!important;transition-duration:0s!important}';
+      doc.head.appendChild(style);
+
+      if (action === 'dish') click('[data-dish="pekingduck"]');
+      if (action === 'cart') {
+        ['pekingduck', 'hargow', 'tea'].forEach((id) => click('[data-add="' + id + '"]'));
+        click('#cartBtn');
+        setTimeout(() => {
+          const input = doc.querySelector('#promoInput');
+          if (input) {
+            input.value = 'DRAGON10';
+            doc.querySelector('#promoApply').click();
+          }
+        }, 600);
+      }
+      if (action === 'auth') {
+        click('#accountBtn');
+        setTimeout(() => click('[data-auth-tab="register"]'), 400);
+      }
+
+      const y = Number(params.get('y') || 0);
+      if (y) setTimeout(() => win.scrollTo({ top: y, behavior: 'instant' }), 250);
+
+      if (params.get('m')) {
+        setTimeout(() => {
+          const box = (el) => {
+            const r = el.getBoundingClientRect();
+            return [Math.round(r.top), Math.round(r.bottom)];
+          };
+          const out = document.createElement('pre');
+          out.id = 'dbg';
+          out.textContent = JSON.stringify({
+            vp: win.innerHeight,
+            hero: box(doc.querySelector('.hero')),
+            card: box(doc.querySelector('.hero__card')),
+            img: box(doc.querySelector('.hero__card img')),
+            body: box(doc.querySelector('.hero__card-body')),
+            font: getComputedStyle(doc.querySelector('.hero__title')).fontFamily
+          });
+          document.body.appendChild(out);
+        }, 1200);
+      }
+    }, 600);
+  });
+</script>
+</body>
+</html>
