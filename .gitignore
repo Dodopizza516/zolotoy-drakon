@@ -3,3 +3,5 @@ zolotoy-drakon-site-v*.zip
 .freebuff/
 .cloud-attachments/
 _sheet.*
+netlify-token.txt
+netlify-deploy.zip
