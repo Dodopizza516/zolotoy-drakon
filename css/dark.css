@@ -848,3 +848,180 @@ body { -webkit-font-smoothing: antialiased; }
   border-radius: 3px;
 }
 .stars.has-error label { color: rgba(214, 84, 74, .5); }
+
+/* ==========================================================================
+   Адаптив v2: любые устройства — от 320 px до широких мониторов,
+   тач-экраны, вырезы, ландшафт телефона, крупные шрифты в формах.
+   ========================================================================== */
+
+html {
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 96px;
+}
+body { overflow-x: clip; }
+
+img, video, iframe, svg, canvas { max-width: 100%; }
+input, select, textarea, button { max-width: 100%; }
+button, a, .btn, .menu-tab, .nav__link, .burger { touch-action: manipulation; }
+
+h1, h2, h3, h4, .hero__title, .section__title, .page-head__title { overflow-wrap: break-word; }
+.contact-card__value, .contact-card__meta, .map-card__label, .info-list dd,
+.review footer strong, .cart-item__title, .dish-card__title, .order__num { overflow-wrap: anywhere; }
+
+/* Поля ввода 16 px: иначе iOS Safari зумит страницу при фокусе */
+@media (max-width: 900px), (pointer: coarse) {
+  .field input, .field select, .field textarea,
+  .menu-search input, .promo-row input, .checkout input, .checkout select { font-size: 16px; }
+  .field select { min-height: 46px; }
+}
+
+/* Тач-экраны: тап-зоны не меньше 44 px и читаемые звёзды */
+@media (pointer: coarse) {
+  .btn { min-height: 46px; }
+  .nav__link { min-height: 46px; }
+  .menu-tab { min-height: 40px; }
+  .icon-btn, .qty button, .cart-item__remove, .modal__close { min-width: 44px; min-height: 44px; }
+  .add-btn { min-height: 44px; }
+  .burger { width: 46px; height: 46px; }
+  .check { gap: 10px; }
+  .check input { width: 20px; height: 20px; margin-top: 2px; }
+  .stars label { padding: 2px 1px; font-size: 30px; }
+  .socials a { min-width: 44px; min-height: 44px; }
+}
+
+/* Без «залипающих» hover-эффектов на сенсорных экранах */
+@media (hover: none) {
+  .dish-card:hover, .contact-card:hover, .add-btn:hover, .btn:hover { transform: none; }
+}
+
+/* Вырезы и скругления экрана */
+@supports (padding: max(0px)) {
+  .topbar, .header, .footer { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+  .drawer__panel { padding-bottom: env(safe-area-inset-bottom); }
+  .toasts { bottom: calc(16px + env(safe-area-inset-bottom)); }
+}
+
+/* Мобильные браузеры с адресной строкой: стабильная высота оверлеев */
+@supports (height: 100dvh) {
+  .drawer, .modal { height: 100dvh; }
+  .nav { max-height: calc(100dvh - 90px); }
+  .modal__dialog { max-height: calc(100dvh - 24px); }
+}
+
+/* ------------------------------------------------- планшеты и небольшие ноутбуки */
+
+@media (max-width: 1024px) {
+  .container { padding: 0 24px; }
+  .section { padding: 88px 0; }
+  .hero__inner { gap: 40px; min-height: clamp(480px, 68vh, 700px); }
+  .hero__card { max-width: 340px; }
+  .reviews { grid-template-columns: repeat(2, 1fr); }
+  .footer__top { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .footer__col--pay { grid-column: span 2; }
+  .account__grid { grid-template-columns: 240px 1fr; }
+  .dish-grid { gap: 22px; }
+}
+
+/* ------------------------------------------------------------------ телефоны */
+
+@media (max-width: 480px) {
+  .container { padding: 0 16px; }
+  .section { padding: 58px 0; }
+  .section__head { gap: 10px; }
+  .section__title { font-size: 26px; }
+  .page-head__title { font-size: clamp(30px, 10vw, 40px); }
+
+  .hero__inner { gap: 30px; padding-top: 44px; padding-bottom: 44px; }
+  .hero__title { font-size: clamp(30px, 9.4vw, 38px); max-width: none; }
+  .hero__lead { font-size: 14px; line-height: 1.7; margin-bottom: 26px; }
+  .hero__actions { gap: 10px; margin-bottom: 34px; }
+  .hero__facts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 16px; }
+  .hero__facts dt { font-size: 26px; }
+  .hero__facts dd { font-size: 10px; }
+  .hero__facts > div + div::before { display: none; }
+  .hero__facts > div:last-child { grid-column: span 2; }
+
+  /* Категории меню — горизонтальная лента вместо высокого столбца тегов */
+  .menu-toolbar { gap: 14px; }
+  .menu-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 0 -16px;
+    padding: 0 16px 6px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+  }
+  .menu-tabs::-webkit-scrollbar { display: none; }
+  .menu-tab { flex: none; white-space: nowrap; scroll-snap-align: start; }
+  .menu-note { font-size: 12.5px; }
+
+  .reviews { grid-template-columns: 1fr; gap: 18px; }
+  .review { padding: 22px 18px; }
+  .review > p:not(.review__stars) { font-size: 17px; }
+  .review-form { margin-top: 26px; }
+  .stars { font-size: 30px; }
+  .rating { font-size: 11px; }
+
+  .timeline li { grid-template-columns: 1fr; gap: 6px; }
+  .info-list > div { grid-template-columns: 1fr; gap: 2px; }
+  .info-list dt { font-size: 10px; }
+  .card-form { padding: 20px 16px; }
+  .gallery figcaption { font-size: 12px; }
+
+  .drawer__panel { width: 100%; }
+  .modal__dialog { width: calc(100% - 20px); margin: 12px auto; padding: 24px 16px; }
+  .modal__dialog--dish { width: calc(100% - 16px); padding: 0; overflow-y: auto; }
+  .dish-modal__body { padding: 20px 16px 22px; }
+  .dish-modal__specs { grid-template-columns: 1fr; }
+  .dish-modal__foot { flex-direction: column; align-items: stretch; gap: 12px; }
+  .dish-modal__foot .btn { width: 100%; }
+
+  .toasts { left: 12px; right: 12px; }
+  .toast { max-width: none; font-size: 12.5px; }
+  .promo-band h2 { font-size: 22px; line-height: 1.3; }
+  .promo-code { display: inline-block; margin-top: 6px; }
+  .footer__brand p { font-size: 13px; }
+}
+
+/* ------------------------------------------------- очень узкие экраны (320 px) */
+
+@media (max-width: 380px) {
+  .container { padding: 0 14px; }
+  .topbar__phone { font-size: 10px; letter-spacing: .02em; }
+  .brand__sub { display: none; }
+  .brand__name { font-size: 17px; }
+  .brand__seal { width: 34px; height: 34px; font-size: 19px; }
+  .hero__title { font-size: 28px; }
+  .hero__facts { grid-template-columns: 1fr; gap: 14px; }
+  .hero__facts > div:last-child { grid-column: auto; }
+  .section__title { font-size: 24px; }
+  .quote blockquote { font-size: 18px; }
+  .review > p:not(.review__stars) { font-size: 16px; }
+  .card-form { padding: 18px 12px; }
+  .btn { font-size: 11px; letter-spacing: .12em; }
+}
+
+/* --------------------------------------- ландшафт телефона (мало высоты) */
+
+@media (max-height: 480px) and (orientation: landscape) {
+  .header__inner { min-height: 62px; }
+  .nav { max-height: calc(100vh - 62px); }
+  .hero__inner { min-height: auto; padding-top: 40px; padding-bottom: 40px; }
+  .modal__dialog { margin: 2vh auto; max-height: 94vh; }
+}
+
+/* -------------------------------------------------- широкие и 2K-мониторы */
+
+@media (min-width: 1440px) {
+  :root { --container: 1300px; }
+  .section { padding: 116px 0; }
+}
+
+@media (min-width: 1900px) {
+  :root { --container: 1400px; }
+  body { font-size: 17px; }
+  .dish-grid { gap: 32px; }
+}
